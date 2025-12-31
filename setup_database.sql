@@ -1,0 +1,9 @@
+CREATE DATABASE birthday_db;
+USE birthday_db;
+
+CREATE TABLE wishes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    message TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
